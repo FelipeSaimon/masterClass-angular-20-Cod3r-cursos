@@ -1,0 +1,13 @@
+<div>
+    <app-title main="Contador simples com angular"></app-title>
+    <div class="flex flex-col gap-5 mt-4 mb-6">
+        <span class="font-semibold text-3xl">{{contador()}}</span>
+    </div>
+    <div class="flex gap-4">
+        <button class="btn btn-primary" (click)="increment()">incrementar</button>
+
+        <button class=" bg-zinc-700 px-2 py-1 rounded-md cursor-pointer" (click)="decrement()">decrementar</button>
+
+        <button class="btn btn-danger" (click)="reset()"  >resetar</button>
+    </div>
+</div>
